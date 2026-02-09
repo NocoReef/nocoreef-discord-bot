@@ -1,3 +1,4 @@
+console.log("🚀 Bot process starting...");
 import 'dotenv/config';
 import {
   Client,
